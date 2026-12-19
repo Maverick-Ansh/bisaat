@@ -1,0 +1,21 @@
+{
+  "appId": "io.github.maverickansh.bisaat",
+  "appName": "Bisaat",
+  "webDir": "www",
+  "backgroundColor": "#14120f",
+  "android": {
+    "backgroundColor": "#14120f",
+    "allowMixedContent": false,
+    "captureInput": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "DARK"
+    },
+    "CapacitorHttp": {
+      "enabled": false
+    }
+  }
+}

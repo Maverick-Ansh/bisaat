@@ -1,0 +1,46 @@
+{
+  "kasparov": {
+    "name": "Garry Kasparov",
+    "short": "Kasparov",
+    "born": 1963,
+    "title": "13th World Champion, 1985 to 2000",
+    "match": {
+      "surname": "kasparov",
+      "exclude": [
+        "georgy"
+      ]
+    },
+    "canonical": "Kasparov, Garry",
+    "sources": [
+      {
+        "label": "PGN Mentor",
+        "url": "https://www.pgnmentor.com/players/Kasparov.zip",
+        "path": "pgnmentor/Kasparov.pgn"
+      },
+      {
+        "label": "Lichess broadcasts",
+        "url": "https://lichess.org/broadcast",
+        "glob": "lichess/pgn/*.pgn",
+        "event_by_year": {
+          "2018": "2018 Champions Showdown: Chess960",
+          "2019": "2019 Champions Showdown: Chess 9LX",
+          "2020": "2020 Champions Showdown: Chess 9LX (online)",
+          "2021": "2021 Champions Showdown: Chess 9LX",
+          "2022": "2022 Champions Showdown: Chess 9LX",
+          "2025": "2025 Clutch Chess: The Legends",
+          "2026": "2026 Clutch Chess: The Legends"
+        },
+        "site_by_year": {
+          "2020": "Online"
+        }
+      }
+    ],
+    "aliases": {
+      "Korchnoi,V": "Korchnoi, Viktor",
+      "Korchnoi, V": "Korchnoi, Viktor",
+      "Kortschnoj, Viktor": "Korchnoi, Viktor",
+      "Kortschnoj,V": "Korchnoi, Viktor",
+      "X3D FRITZ": "X3D Fritz (computer)"
+    }
+  }
+}

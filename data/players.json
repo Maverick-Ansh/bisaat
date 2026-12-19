@@ -1,0 +1,11 @@
+[
+ {
+  "id": "kasparov",
+  "name": "Garry Kasparov",
+  "short": "Kasparov",
+  "born": 1963,
+  "title": "13th World Champion, 1985 to 2000",
+  "games": 2190,
+  "span": "1976-2026"
+ }
+]

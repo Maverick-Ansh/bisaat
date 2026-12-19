@@ -1,0 +1,28 @@
+{
+  "name": "bisaat",
+  "version": "1.0.0",
+  "description": "Bisaat: every game of the great champions, with PGN, result and opponent. Strike off the ones you have studied.",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "vendor": "node scripts/vendor.mjs",
+    "build:www": "node scripts/build-www.mjs",
+    "test": "node test/data.test.mjs && node test/logic.test.mjs",
+    "android:sync": "node scripts/vendor.mjs && node scripts/build-www.mjs && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.3",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/clipboard": "^8.0.0",
+    "@capacitor/core": "^8.6.3",
+    "@capacitor/preferences": "^8.0.1",
+    "@capacitor/share": "^8.0.3",
+    "chessground": "^9.2.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^8.6.3",
+    "puppeteer-core": "^25.19.0"
+  }
+}
